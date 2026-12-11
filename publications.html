@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+        name="description"
+        content="Computer Vision, Intelligent Transportation, and Low-Altitude Systems Academic Portfolio"
+    >
+
+    <title>Publications · Academic Portfolio</title>
+
+    <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script defer src="data/news.js"></script>
+    <script defer src="data/publications.js"></script>
+    <script defer src="assets/js/app.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">跳至正文</a>
+
+    <header>
+        <div class="nav-wrap">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">
+                    A<span>·</span>
+                </span>
+
+                <span>
+                    <small>ACADEMIC PORTFOLIO</small>
+                </span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                aria-controls="navigation"
+                aria-expanded="false"
+            >
+                菜单
+            </button>
+
+            <nav id="navigation" aria-label="主导航">
+                <a href="index.html">Homepage</a>
+                <a href="research.html">Research Directions</a>
+                <a href="publications.html" aria-current="page">Publications</a>
+                <!-- <a href="teaching.html">Teaching</a> -->
+                <a href="resources.html">Resources</a>
+                <a href="contact.html">Contact Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="page-heading">
+            <h1>Publications</h1>
+        </div>
+
+        <div class="filter-bar">
+            <label>
+                Search
+                <input
+                    id="paper-search"
+                    type="search"
+                    placeholder="标题、作者或期刊 / 会议"
+                >
+            </label>
+
+            <label>
+                TOPICS
+                <select id="paper-topic">
+                    <option value="all">TOPICS</option>
+                    <option value="Transportation">Urban computing</option>
+                    <option value="Vision">Computer Vision</option>
+                    <option value="LAE">Low-Altitude Economy</option>
+                </select>
+            </label>
+        </div>
+
+        <p class="muted" id="paper-count" aria-live="polite"></p>
+
+        <div id="publication-list"></div>
+    </main>
+
+    <footer>
+
+        <div>
+
+            <small>
+                © <span id="year"></span> yanjie_wen@cafuc.edu.cn
+            </small>
+        </div>
+    </footer>
+
+    <script defer src="assets/js/manage.js"></script>
+</body>
+</html>
