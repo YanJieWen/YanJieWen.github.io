@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+        name="description"
+        content="计算机视觉、智慧交通与低空智能系统个人学术主页"
+    >
+
+    <title>动态维护 · 个人学术主页</title>
+
+    <link rel="icon" href="assets/images/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script defer src="data/news.js"></script>
+    <script defer src="data/publications.js"></script>
+    <script defer src="assets/js/app.js"></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">跳至正文</a>
+
+    <header>
+        <div class="nav-wrap">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">A<span>·</span></span>
+                <span>
+                    <small>ACADEMIC PORTFOLIO</small>
+                </span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                aria-controls="navigation"
+                aria-expanded="false"
+            >
+                菜单
+            </button>
+
+            <nav id="navigation" aria-label="主导航">
+                <a href="index.html">主页</a>
+                <a href="research.html">研究方向</a>
+                <a href="publications.html">论文成果</a>
+                <a href="teaching.html">教学指导</a>
+                <a href="resources.html">资源分享</a>
+                <a href="contact.html">联系我</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <div class="page-heading">
+            <p class="eyebrow">NEWS EDITOR</p>
+            <h1>录用动态维护</h1>
+            <p class="lead">
+                添加或编辑消息后，主页会同步更新。可导出数据文件，保存到项目中长期使用。
+            </p>
+        </div>
+
+        <div class="notice">
+            这是本地编辑工具，不是带身份验证的后台。浏览器保存仅作用于当前浏览器与站点；请导出 news.js 替换 data/news.js，使其他浏览器和部署版本也能读取。不要填写未公开信息。
+        </div>
+
+        <p id="storage-note" class="muted"></p>
+
+        <div class="editor-grid">
+            <form id="news-form" class="panel">
+                <h2 id="form-title">新增录用信息</h2>
+
+                <input type="hidden" id="edit-id">
+
+                <label>
+                    录用日期
+                    <input type="date" id="entry-date" required>
+                </label>
+
+                <label>
+                    论文标题
+                    <input
+                        id="entry-title"
+                        maxlength="180"
+                        required
+                        placeholder="填写真实录用论文标题"
+                    >
+                </label>
+
+                <label>
+    作者信息
+    <input
+        id="entry-authors"
+        maxlength="300"
+        placeholder="例如：Yanjie Wen, XX Zhang, XX Li"
+        required
+    >
+</label>
+
+                <label>
+                    期刊 / 会议
+                    <input
+                        id="entry-venue"
+                        maxlength="120"
+                        required
+                    >
+                </label>
+
+                <label>
+                    简短说明
+                    <textarea
+                        id="entry-summary"
+                        maxlength="500"
+                        rows="3"
+                    ></textarea>
+                </label>
+
+                <label>
+                    论文链接（可选）
+                    <input
+                        id="entry-url"
+                        type="url"
+                        placeholder="https://..."
+                    >
+                </label>
+
+                <label class="checkbox">
+                    <input id="entry-demo" type="checkbox">
+                    这是演示数据
+                </label>
+
+                <div class="actions">
+                    <button class="primary" type="submit">
+                        保存动态
+                    </button>
+                    <button type="button" id="cancel-edit">
+                        清空表单
+                    </button>
+                </div>
+
+                <p id="editor-status" role="status"></p>
+            </form>
+
+            <div>
+                <div class="actions editor-actions">
+                    <button id="export-news">导出 news.js</button>
+                </div>
+
+                <div id="manage-list"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div>
+            <strong>探索视觉智能，服务交通安全。</strong>
+            <p>计算机视觉 · 多模态学习 · 智能交通</p>
+        </div>
+
+        <div>
+            <a href="news.html">全部动态</a>
+            <a href="manage.html">动态维护</a>
+
+            <small>
+                © <span id="year"></span> 您的姓名 · 本地学术主页模板
+            </small>
+        </div>
+    </footer>
+
+    <script defer src="assets/js/manage.js"></script>
+</body>
+</html>
